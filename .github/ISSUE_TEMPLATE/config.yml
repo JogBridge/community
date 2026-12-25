@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup help and ideas
+    url: https://github.com/JogBridge/community/discussions
+    about: Ask a question, compare setups or suggest a feature.
+  - name: Controller pack catalog
+    url: https://github.com/JogBridge/controller-packs
+    about: Check existing packs and learn how to contribute a definition.

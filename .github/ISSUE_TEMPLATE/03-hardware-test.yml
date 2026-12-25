@@ -1,0 +1,46 @@
+name: Share a hardware test
+description: Confirm what you observed on a physical controller.
+title: "[Hardware] "
+labels: ["hardware test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include only the controls you tested. Please omit serial numbers, USB paths, full reports and personal profiles.
+        Use the bug form for a virtual device.
+  - type: input
+    id: hardware
+    attributes:
+      label: Manufacturer, model and hardware revision
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: JogBridge, pack and Windows versions
+    validations:
+      required: true
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: Checks performed on the physical unit
+      options:
+        - label: Input detection
+        - label: Jog wheel rotation or touch
+        - label: Buttons and pads
+        - label: Knobs and faders
+        - label: Visible LED changes
+        - label: Visible level meter movement
+  - type: textarea
+    id: results
+    attributes:
+      label: Observed results
+      description: Describe each action and what you saw. A driver status of Sent confirms a write. Note visible light separately.
+      placeholder: I turned the left jog clockwise and the left wheel in JogBridge followed.
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: Related issue or pull request
+      placeholder: Link to an existing request, if any

@@ -1,0 +1,57 @@
+name: Report a bug
+description: Report unexpected behavior in JogBridge.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public report. Crop screenshots and remove usernames, serial numbers, file paths and personal mappings.
+        Keep full workspace files and device dumps on your computer.
+  - type: input
+    id: version
+    attributes:
+      label: JogBridge version and Windows version
+      placeholder: JogBridge 1.0.0 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Controller model and pack version
+      description: Include the exact revision or specify Virtual device.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Connection or detection
+        - Mapping or input
+        - Lighting or meters
+        - Macros or profiles
+        - Visual layout or pack editor
+        - Startup or other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the selected input and which controls you used.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: For lighting, include Preview or Live, the output status and what the physical LEDs did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true

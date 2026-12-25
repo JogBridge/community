@@ -1,0 +1,50 @@
+name: Request a controller
+description: Suggest a new controller model or a different hardware revision.
+title: "[Controller] "
+labels: ["controller request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search for your model first. English and Japanese are both welcome.
+        This issue and its attachments will be public. Remove serial numbers, device paths and personal settings.
+  - type: input
+    id: model
+    attributes:
+      label: Manufacturer, model and revision
+      placeholder: Brand, exact model and generation printed on the controller
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: What would you like to use?
+      options:
+        - label: A visual layout of my controller
+        - label: Jog wheels, pads, knobs or faders
+        - label: LEDs or level meters
+        - label: I can help test on a physical unit
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Input type
+      options:
+        - Unsure
+        - MIDI
+        - HID
+        - Both MIDI and HID
+  - type: input
+    id: identifiers
+    attributes:
+      label: MIDI port name or USB vendor and product IDs
+      description: Include only VID and PID for USB devices. Omit any serial number and the full device path.
+  - type: textarea
+    id: appearance
+    attributes:
+      label: Product page, overhead photo or dimensions
+      description: Attach your own cropped photo or link to a manufacturer drawing. Give dimensions in mm if known.
+  - type: textarea
+    id: example
+    attributes:
+      label: One control in Input monitor
+      description: Name the physical control and show a few values for each direction or press and release. Skip this if you only need to request a model.

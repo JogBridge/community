@@ -1,0 +1,46 @@
+name: 実機テストの結果を送る
+description: 手元のコントローラーで確認した入力や点灯の結果を共有できます。
+title: "[Hardware] "
+labels: ["hardware test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        実機で試した操作だけを記入してください。投稿は公開されます。シリアル番号、USBのパス、機器の全データ、個人プロファイルは省いてください。
+        仮想デバイスの問題は[不具合報告](https://github.com/JogBridge/community/issues/new?template=02-bug-ja.yml)からお願いします。
+  - type: input
+    id: hardware
+    attributes:
+      label: メーカー・型番・世代
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: JogBridge、パック、Windowsのバージョン
+    validations:
+      required: true
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: 実機で確認した項目
+      options:
+        - label: 入力機器の検出
+        - label: ジョグの回転・タッチ
+        - label: ボタン・パッド
+        - label: ノブ・フェーダー
+        - label: LEDの点灯変化を目視で確認
+        - label: レベルメーターの動きを目視で確認
+  - type: textarea
+    id: results
+    attributes:
+      label: 確認した結果
+      description: 操作ごとに結果を書いてください。Sent はドライバーが書き込みを受け付けたことを示します。実際の点灯も確認できた場合は、その様子を添えてください。
+      placeholder: 左ジョグを時計回りに回すと、画面の左ジョグも同じ方向に回転しました。
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: 関連するIssueやプルリクエスト
+      placeholder: 既存のリクエストがあればリンクを貼ってください

@@ -1,0 +1,57 @@
+name: 不具合を報告
+description: JogBridgeで期待した動作と異なる結果になったときに使います。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        投稿内容は公開されます。画像を切り抜き、ユーザー名、シリアル番号、ファイルパス、個人の割り当てを隠してください。
+        設定ファイルや機器の全データは手元で保管してください。
+  - type: input
+    id: version
+    attributes:
+      label: JogBridgeとWindowsのバージョン
+      placeholder: JogBridge 1.0.3、Windows 11
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 機種名とパックのバージョン
+      description: 型番や世代も添えてください。画面上で試した場合は「仮想デバイス」と記入してください。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 問題が起きた箇所
+      options:
+        - 接続・機器の検出
+        - マッピング・入力
+        - ライティング・メーター
+        - マクロ・プロファイル
+        - レイアウト表示・パック編集
+        - 起動・その他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 再現手順
+      description: 選んだ入力機器と、操作したボタンや画面を順番に書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 実際に起きたこと
+      description: 点灯の問題では、プレビューとLiveのどちらを選んだか、出力状態の表示、実機のLEDの様子を添えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作
+    validations:
+      required: true

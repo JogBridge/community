@@ -1,0 +1,50 @@
+name: 機種をリクエスト
+description: 新しい機種や別の世代のコントローラーへの対応を希望する場合に使います。
+title: "[Controller] "
+labels: ["controller request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [既存のリクエスト](https://github.com/JogBridge/community/issues?q=is%3Aissue+label%3A%22controller+request%22)も検索してみてください。機種名だけでも投稿できます。
+        投稿と添付ファイルは公開されます。シリアル番号、機器のパス、個人設定は取り除いてください。
+  - type: input
+    id: model
+    attributes:
+      label: メーカー・型番・世代
+      placeholder: 本体に書かれている正確な製品名と、分かれば世代やリビジョン
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: 希望する機能や協力できること
+      options:
+        - label: 実機に合わせたレイアウト表示
+        - label: ジョグ、パッド、ノブ、フェーダーの入力
+        - label: LEDやレベルメーターの出力
+        - label: 手元の実機でテストに協力できます
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 入力方式
+      options:
+        - 不明
+        - MIDI
+        - HID
+        - MIDIとHIDの両方
+  - type: input
+    id: identifiers
+    attributes:
+      label: MIDIポート名、またはUSBのベンダーIDと製品ID
+      description: USB機器はVIDとPIDだけを記入し、シリアル番号やデバイスパス全体は省いてください。
+  - type: textarea
+    id: appearance
+    attributes:
+      label: 製品ページ、真上から撮った写真、寸法
+      description: ご自身で撮影した写真を機材部分だけ切り抜いて添付するか、メーカーの寸法図へのリンクを貼ってください。寸法はmm単位でお願いします。
+  - type: textarea
+    id: example
+    attributes:
+      label: 入力モニターに表示された値
+      description: 部品をひとつ選び、左右に回したとき、または押したときと離したときの値を数行だけ記入してください。機種のリクエストのみの場合は空欄で構いません。

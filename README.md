@@ -2,6 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge Community</h1>
+<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
 <p align="center">Get help with a setup or help us bring another controller to JogBridge.</p>
 <p align="center">
   <a href="https://github.com/JogBridge/community/issues/new?template=01-controller.yml">Request a controller</a> ·
@@ -14,7 +15,7 @@
 
 | If you want to… | Start here |
 | --- | --- |
-| See which controllers are available | [Browse the pack catalog](https://github.com/JogBridge/controller-packs#catalog) |
+| See which controllers are available | [Search all 31 bundled layouts](https://jogbridge.riyo.me/?lang=en#controllers) |
 | Add a missing controller or revision | [Search existing requests](https://github.com/JogBridge/community/issues?q=is%3Aissue+label%3A%22controller+request%22) or [open a request](https://github.com/JogBridge/community/issues/new?template=01-controller.yml) |
 | Report a mapping, lighting or display problem | [File a bug](https://github.com/JogBridge/community/issues/new?template=02-bug.yml) with the smallest steps that reproduce it |
 | Confirm that a particular control works on a physical unit | [Send a hardware report](https://github.com/JogBridge/community/issues/new?template=03-hardware-test.yml) |

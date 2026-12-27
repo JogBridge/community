@@ -1,0 +1,46 @@
+name: 分享實機測試
+description: 分享使用真實控制器時的觀察結果。
+title: "[Hardware] "
+labels: ["hardware test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        僅填寫實際測試的控制項。請勿提供序列號、USB 路徑、完整報告或個人設定檔。
+        虛擬裝置問題請使用問題報告表單。
+  - type: input
+    id: hardware
+    attributes:
+      label: 廠商、型號及硬體版本
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: JogBridge、控制器套件及 Windows 版本
+    validations:
+      required: true
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: 實機測試專案
+      options:
+        - label: 輸入識別
+        - label: 轉盤旋轉或觸控
+        - label: 按鈕和打擊墊
+        - label: 旋鈕和推子
+        - label: 可見的 LED 變化
+        - label: 可見的電平表變化
+  - type: textarea
+    id: results
+    attributes:
+      label: 觀察結果
+      description: 請說明操作及觀察結果。Sent 表示驅動已接受寫入，請另行說明實際亮燈情況。
+      placeholder: 順時針轉動左轉盤時，介面左側轉盤也跟著同向旋轉。
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: 相關 Issue 或拉取請求
+      placeholder: 如已有相關請求，請附上鍊接。

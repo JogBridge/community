@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Setup help and ideas / 設定の相談・機能の提案
+  - name: Setup help and ideas / 設定の相談・機能の提案 / 도움말 / 帮助 / 說明
     url: https://github.com/JogBridge/community/discussions
     about: Ask a question or suggest a feature. 日本語でも質問や機能の提案ができます。
-  - name: Controller catalog / 対応機種一覧
+  - name: Controller catalog / 対応機種一覧 / 지원 기기 / 支持机型 / 支援機型
     url: https://jogbridge.riyo.me/#controllers
     about: Check your model before requesting a new pack. 型番から対応状況を検索できます。

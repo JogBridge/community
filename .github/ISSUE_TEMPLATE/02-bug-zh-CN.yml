@@ -1,0 +1,57 @@
+name: 报告问题
+description: 报告 JogBridge 的异常行为。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        报告将公开，请裁剪截图并移除用户名、序列号、文件路径和个人映射。
+        请勿上传完整工作区或设备转储。
+  - type: input
+    id: version
+    attributes:
+      label: JogBridge 和 Windows 版本
+      placeholder: Windows 11 上的 JogBridge 1.2.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 控制器型号和控制器包版本
+      description: 请注明准确的硬件版本或虚拟设备。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题类别
+      options:
+        - 连接或识别
+        - 映射或输入
+        - 灯光或电平表
+        - 宏或配置文件
+        - 布局或控制器包编辑器
+        - 启动或其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请注明选中的输入和操作过的控件。
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际发生了什么？
+      description: 灯光问题请注明预览或实机输出、输出状态及实际 LED 反应。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果是什么？
+    validations:
+      required: true

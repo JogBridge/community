@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please search for your model first. English and Japanese are both welcome.
+        Please search for your model first. English, Japanese, Korean and Chinese are welcome.
         This issue and its attachments will be public. Remove serial numbers, device paths and personal settings.
   - type: input
     id: model

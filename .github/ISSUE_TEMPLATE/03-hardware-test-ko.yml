@@ -1,0 +1,46 @@
+name: 실기 테스트 결과 공유
+description: 실제 장치에서 관찰한 결과를 공유합니다.
+title: "[Hardware] "
+labels: ["hardware test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        테스트한 항목만 적어 주세요. 일련번호, USB 경로, 전체 로그와 개인 프로필은 제외하세요.
+        가상 장치 문제는 오류 신고를 이용하세요.
+  - type: input
+    id: hardware
+    attributes:
+      label: 제조사, 모델 및 하드웨어 버전
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: JogBridge, 팩 및 Windows 버전
+    validations:
+      required: true
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: 실기에서 확인한 항목
+      options:
+        - label: 입력 인식
+        - label: 조그 휠 회전 또는 터치
+        - label: 버튼 및 패드
+        - label: 노브 및 페이더
+        - label: 실제 LED 변화
+        - label: 실제 레벨 미터 움직임
+  - type: textarea
+    id: results
+    attributes:
+      label: 확인한 결과
+      description: 조작과 결과를 적어 주세요. Sent는 드라이버가 전송을 수락했다는 뜻입니다. 실제 점등 여부도 적어 주세요.
+      placeholder: 왼쪽 조그를 시계 방향으로 돌리자 화면 왼쪽 휠도 같은 방향으로 돌았습니다.
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: 관련 이슈 또는 풀 리퀘스트
+      placeholder: 기존 요청이 있다면 링크를 넣어 주세요.

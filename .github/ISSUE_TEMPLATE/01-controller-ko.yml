@@ -1,0 +1,50 @@
+name: 컨트롤러 요청
+description: 새 모델이나 다른 세대의 장치를 제안합니다.
+title: "[Controller] "
+labels: ["controller request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        먼저 모델을 검색해 주세요. 한국어로 작성하셔도 됩니다.
+        글과 첨부 파일은 공개됩니다. 일련번호, 장치 경로, 개인 설정을 지워 주세요.
+  - type: input
+    id: model
+    attributes:
+      label: 제조사, 모델, 세대
+      placeholder: 본체에 적힌 브랜드, 정확한 모델명과 세대
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: 어떤 기능을 원하시나요?
+      options:
+        - label: 실기와 같은 레이아웃
+        - label: 조그 휠, 패드, 노브 또는 페이더
+        - label: LED 또는 레벨 미터
+        - label: 실기 테스트에 참여할 수 있습니다
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 입력 방식
+      options:
+        - 잘 모르겠습니다
+        - MIDI
+        - HID
+        - MIDI와 HID 모두
+  - type: input
+    id: identifiers
+    attributes:
+      label: MIDI 포트 이름 또는 USB 제조사 및 제품 ID
+      description: USB는 VID와 PID만 적어 주세요. 일련번호와 전체 경로는 제외해 주세요.
+  - type: textarea
+    id: appearance
+    attributes:
+      label: 제품 페이지, 위에서 찍은 사진 또는 치수
+      description: 직접 찍은 사진을 필요한 부분만 잘라 첨부하거나 제조사 도면 링크를 주세요. 치수는 mm로 적어 주세요.
+  - type: textarea
+    id: example
+    attributes:
+      label: 입력 모니터의 컨트롤 예시
+      description: 컨트롤 이름과 양방향 또는 눌렀다 놓을 때의 값을 알려 주세요. 단순 요청이면 생략해도 됩니다.

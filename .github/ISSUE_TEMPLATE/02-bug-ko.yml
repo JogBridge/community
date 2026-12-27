@@ -1,0 +1,57 @@
+name: 오류 신고
+description: JogBridge의 예상치 못한 동작을 신고합니다.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 공개됩니다. 화면을 잘라 사용자 이름, 일련번호, 파일 경로와 개인 매핑을 지워 주세요.
+        전체 작업 파일이나 장치 덤프는 올리지 마세요.
+  - type: input
+    id: version
+    attributes:
+      label: JogBridge 및 Windows 버전
+      placeholder: Windows 11에서 JogBridge 1.2.0 사용
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 기기 모델 및 팩 버전
+      description: 정확한 세대나 가상 장치 여부를 알려 주세요.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 문제 영역
+      options:
+        - 연결 또는 인식
+        - 매핑 또는 입력
+        - 조명 또는 미터
+        - 매크로 또는 프로필
+        - 레이아웃 또는 팩 편집기
+        - 시작 또는 기타
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 재현 방법
+      description: 선택한 입력과 조작한 컨트롤을 알려 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 어떤 일이 일어났나요?
+      description: 조명 문제는 미리보기 또는 실시간 여부, 출력 상태, 실제 LED 반응을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 예상한 결과는 무엇인가요?
+    validations:
+      required: true

@@ -1,0 +1,50 @@
+name: 申请支持新机型
+description: 申请支持新型号或其他硬件版本。
+title: "[Controller] "
+labels: ["controller request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索型号。欢迎使用中文提交。
+        内容与附件会公开，请移除序列号、设备路径和个人设置。
+  - type: input
+    id: model
+    attributes:
+      label: 厂商、型号和硬件版本
+      placeholder: 设备上标示的品牌、准确型号和代数
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: 希望使用哪些功能？
+      options:
+        - label: 与实机一致的布局
+        - label: 转盘、打击垫、旋钮或推子
+        - label: LED 或电平表
+        - label: 愿意协助实机测试
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 输入方式
+      options:
+        - 不确定
+        - MIDI
+        - HID
+        - MIDI 和 HID
+  - type: input
+    id: identifiers
+    attributes:
+      label: MIDI 端口名称或 USB 厂商和产品 ID
+      description: USB 设备只需 VID 和 PID，请勿填写序列号或完整设备路径。
+  - type: textarea
+    id: appearance
+    attributes:
+      label: 产品页面、俯视照片或尺寸
+      description: 请附上自己拍摄并裁剪的照片或厂商图纸链接，已知尺寸请用毫米表示。
+  - type: textarea
+    id: example
+    attributes:
+      label: 输入监视器中的控件示例
+      description: 请说明控件名称及双向操作或按下和松开时的几个数值。仅申请机型可跳过。

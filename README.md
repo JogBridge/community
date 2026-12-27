@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge Community</h1>
-<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
+<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">Get help with a setup or help us bring another controller to JogBridge.</p>
 <p align="center">
   <a href="https://github.com/JogBridge/community/issues/new?template=01-controller.yml">Request a controller</a> ·
@@ -21,7 +21,7 @@
 | Confirm that a particular control works on a physical unit | [Send a hardware report](https://github.com/JogBridge/community/issues/new?template=03-hardware-test.yml) |
 | Ask for setup help or share a workflow | [Start a discussion](https://github.com/JogBridge/community/discussions) |
 
-You can write in English or Japanese. A model name and revision are enough to start a request. If someone has already requested your model, add your findings to that issue.
+English, Japanese, Korean and Chinese are welcome. A model name and revision are enough to start a request. If someone has already requested your model, add your findings to that issue.
 
 ## Collect a useful example
 

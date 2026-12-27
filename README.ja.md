@@ -7,7 +7,7 @@
 
 | やりたいこと | どこから始める？ |
 | --- | --- |
-| 自分の機種を探す | [同梱の32機種を検索](https://jogbridge.riyo.me/?lang=ja#controllers) |
+| 自分の機種を探す | [同梱の91機種を検索](https://jogbridge.riyo.me/?lang=ja#controllers) |
 | 新しい機種や別の世代に対応してほしい | [既存のリクエストを検索](https://github.com/JogBridge/community/issues?q=is%3Aissue+label%3A%22controller+request%22) · [機種をリクエスト](https://github.com/JogBridge/community/issues/new?template=01-controller-ja.yml) |
 | 操作や点灯、表示に問題がある | [不具合を報告](https://github.com/JogBridge/community/issues/new?template=02-bug-ja.yml) |
 | 実機で動作を確認した | [実機テストの結果を送る](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ja.yml) |

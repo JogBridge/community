@@ -7,10 +7,10 @@
 
 | やりたいこと | どこから始める？ |
 | --- | --- |
-| 自分の機種を探す | [同梱の105機種を検索](https://jogbridge.riyo.me/?lang=ja#controllers) |
+| 自分の機種を探す | [同梱の105機種を検索](https://jogbridge.riyo.me/ja/controllers/) |
 | 新しい機種や別の世代に対応してほしい | [既存のリクエストを検索](https://github.com/JogBridge/community/issues?q=is%3Aissue+label%3A%22controller+request%22) · [機種をリクエスト](https://github.com/JogBridge/community/issues/new?template=01-controller-ja.yml) |
 | 操作や点灯、表示に問題がある | [不具合を報告](https://github.com/JogBridge/community/issues/new?template=02-bug-ja.yml) |
-| 実機で動作を確認した | [実機テストの結果を送る](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ja.yml) |
+| 使っている機種の動作を共有したい | [機種の動作状況を共有](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ja.yml) |
 | 設定を相談したい、使い方を紹介したい | [Discussionsで話す](https://github.com/JogBridge/community/discussions) |
 
 機種のリクエストは、メーカーと正確な型番だけでも送れます。MK1、MK2などの世代が分かる場合は併記してください。すでに同じ機種のIssueがあれば、そこに情報を追加できます。
@@ -37,4 +37,4 @@
 
 **Windows版はどこで入手できますか？**
 
-[公式サイトからダウンロード](https://jogbridge.riyo.me/?lang=ja#download)できます。[インストールと更新の手順](https://github.com/JogBridge/releases/blob/main/README.ja.md)もご覧ください。
+[公式サイトからダウンロード](https://jogbridge.riyo.me/ja/downloads/)できます。[インストールと更新の手順](https://github.com/JogBridge/releases/blob/main/README.ja.md)もご覧ください。
